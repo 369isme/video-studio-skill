@@ -1,22 +1,46 @@
-# Video Studio Skill
+# Vertical Shorts Studio: Locked-Cast Video Production
 
-Produce a finished vertical short (9:16) end to end, from intake to a ready-to-post package, in a chosen format such as Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel-style 3D, living-world overlay, presenter replacement, or colored-pencil animation.
+A Muse skill for making finished vertical shorts (9:16) instead of loose
+prompts: lock the cast, approve a scene table, produce scene by scene, then
+ship a captioned master with a posting package.
 
-## When to use
+Formats covered include stickman line art, Roblox-style and Onthel-style 3D,
+Remotion motion graphics, living-world overlays, presenter replacement, and
+colored-pencil animation.
 
-- User wants a TikTok, Reels, or Shorts video made, not just a prompt
-- A character, mascot, or presenter must stay identical across scenes
-- The story needs several scenes joined into one coherent short
-- User asks to remake a reference style without copying its assets
+## Shorts this studio is good at
 
-## How to use
+- Recurring-character stories, such as Leo the Stickman Courier, where the
+  green cap and red scarf must survive every scene unchanged.
+- Miniature-diorama pieces like Pasar Pagi, where a three-minute scene needs
+  an advancing market story rather than a looped five-second clip.
+- Reference-style remakes built from original assets, never copied frames.
+- Multi-scene TikTok, Reels, and Shorts pieces with timed captions.
 
-Copy `SKILL.md` into a Muse chat, or install this folder as a skill in Muse, Claude, ChatGPT, Gemini, or Cursor. Follow the workflow steps in order and ask for approval at key points before publishing, sending, paying, deleting, or installing anything.
+## Running a production
 
-## Original development
+1. Install this folder as a skill, or paste `SKILL.md` into a Muse chat.
+2. Describe the short: format, duration, platform, narration language.
+3. Approve the cast sheet and scene table before anything renders.
+4. Review scenes as they land; redo single scenes, not the whole film.
+5. Receive the master, captioned cut, titles, and caption text, then
+   approve posting yourself.
 
-This is a clean rewrite in original words, developed for Muse work (video, AkunHub app, social content, and agent work). It is not a 100 percent copy of the original skill. See `CREDITS.md` for the original source.
+Example prompt: "Make a five-scene Leo courier short, forty seconds,
+vertical, Indonesian narration, captions on, no watermark."
 
-## License
+## Ground rules baked in
+
+No invented render results or view counts, no watermark unless accepted,
+story that advances instead of looping, and approval before publishing,
+sending, paying, deleting, or installing anything.
+
+## Where this came from
+
+Written fresh in original wording for Muse video work and developed around
+the Leo and Pasar Pagi productions. It is not a copy of its inspiration;
+`CREDITS.md` names that source and keeps its attribution intact.
+
+## Licence for this studio pack
 
 MIT — see `LICENSE`.

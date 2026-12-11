@@ -1,8 +1,12 @@
 # Credits
 
-## Original source
+## Where the idea came from
 
 - **muse-video-skills** — bungrahman/muse-video-skills
 - Source: https://github.com/bungrahman/muse-video-skills
 
-This folder (`video-studio-skill`) is a clean rewrite in original words, renamed and developed for Muse work. It does not reproduce the original skill text or assets. Credit for the original idea belongs to its source above. The original repository's own license continues to apply to the original work.
+The `video-studio-skill` folder is an original-wording rewrite, renamed and
+developed for Muse productions such as Leo the Stickman Courier and the
+Pasar Pagi diorama. It reproduces neither the original skill text nor its
+assets. Credit for the original idea stays with the source above, and the
+original repository's own license continues to govern the original work.

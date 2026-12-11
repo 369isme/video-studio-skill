@@ -3,92 +3,127 @@ name: video-studio-skill
 description: 'Vertical short-form video production for Muse across 3D, stickman, motion graphics, and presenter formats with locked characters and quality gates'
 ---
 
-# Video Studio Skill
+# Vertical Shorts Studio: Locked-Cast Video Production
 
-Produce a finished vertical short (9:16) end to end, from intake to a ready-to-post package, in a chosen format such as Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel-style 3D, living-world overlay, presenter replacement, or colored-pencil animation.
+Make a finished 9:16 short, not a pile of prompts: one locked cast, one scene
+table the user approved, scenes produced against that table, then a captioned
+master plus a posting package. Formats in scope include stickman line art,
+Roblox-style and Onthel-style 3D, Remotion motion graphics, living-world
+overlays, presenter replacement, and colored-pencil animation.
 
-This is a clean rewrite in original words, developed for Muse work. It is not a copy of the original skill. Credit for the original idea and source is kept in `CREDITS.md`.
+Written fresh for Muse work in original wording. The source that inspired it
+is credited in `CREDITS.md`; nothing here reproduces that source's text.
 
-## When to use
+## Reach for this studio when
 
-- User wants a TikTok, Reels, or Shorts video made, not just a prompt
-- A character, mascot, or presenter must stay identical across scenes
-- The story needs several scenes joined into one coherent short
-- User asks to remake a reference style without copying its assets
+- The user asks for a TikTok, Reels, or Shorts video to actually be made.
+- A mascot, courier, or presenter has to look identical in every scene.
+- Several scenes must join into one story instead of unrelated clips.
+- A reference style should be recreated with original assets, never copied.
+- An existing short needs a new scene that matches the old ones exactly.
 
-## Principles
+Skip it for a single still image, a logo, or a long-form edit with no
+recurring character; those are cheaper with a narrower tool.
 
-- Be honest about status, limits, and proof. Never invent numbers, connections, or results.
-- Ask for approval before publishing, sending, paying, deleting, or installing anything.
-- Keep GitHub documentation in English. App and web user interfaces for the user stay in Bahasa Indonesia unless the user says otherwise.
-- Credit original sources. Renaming a skill does not erase its origin.
-- Prefer the smallest change that fully solves the task, then verify it.
+## House rules before the first frame
 
-## Workflow
+- Honesty about status: never invent a render result, a view count, a
+  connection, or a platform acceptance that was not observed.
+- No watermark on miniature-diorama or animation output unless the user
+  explicitly accepts one after seeing it.
+- Story must advance. A scene that loops the previous action to fill time
+  is a defect, not padding; lengthen the plot instead.
+- Publishing, sending, paying, deleting, or installing waits for approval.
+- GitHub-facing text is English; the app or web UI the user operates stays
+  in Bahasa Indonesia unless they say otherwise.
+- Smallest sufficient change first, then verify the actual file plays.
 
-### Step 1 — Lock the format and cast
+## From brief to posting package
 
-Confirm format, duration, aspect ratio, language, voice, and the locked cast sheet before writing scenes. Record colors, clothing, props, and forbidden changes. A cast that drifts is the most common reason a short looks amateur.
+### 1. Freeze format and cast sheet
 
-### Step 2 — Build the scene table
+Confirm format, target duration, aspect ratio, narration language, voice,
+and music direction in one pass. Then write the cast sheet: silhouette,
+colors, clothing, props, facial marks, and a short list of forbidden
+changes (no new hat, no color swap, no extra character). Every later scene
+prompt or drawing instruction quotes this sheet verbatim.
 
-Write one row per scene: visual, action, camera, dialogue or narration, sound, and duration. Keep one main action per scene. Get approval on the table before rendering anything expensive.
+### 2. Table the scenes, get a yes
 
-### Step 3 — Produce scene by scene
+One row per scene: visual, single main action, camera move, dialogue or
+narration line, sound cue, and seconds. Two big actions in one row means
+the row splits. Show the table and wait for approval before any expensive
+generation or render; re-tabling is free, re-rendering is not.
 
-Generate or code each scene against the same cast sheet and camera grammar. Save intermediate files with scene numbers so a single bad scene can be redone without rebuilding the whole video.
+### 3. Produce scene by scene, numbered
 
-### Step 4 — Assemble and caption
+Generate or code each scene against the same cast sheet and camera grammar.
+Save intermediates with scene numbers (`scene-01`, `scene-02`, ...) so one
+bad scene can be redone without rebuilding the whole short. Check each
+scene against the cast sheet as it lands, not at the end.
 
-Join scenes in order, normalize loudness, add captions timed to speech, and export a clean master plus a captioned social version. Keep an uncaptioned master for re-edits.
+### 4. Assemble, caption, master
 
-### Step 5 — Deliver a posting package
+Join in table order, normalize loudness for a phone speaker, and time
+captions to the spoken line rather than the scene boundary. Export two
+files: a clean uncaptioned master for future re-edits and a captioned
+social cut. Watch the export end to end before calling it finished.
 
-Deliver the video file, title options, caption text, hashtags per platform, and a short note on what was verified. Never claim a render is finished until the file plays to the end.
+### 5. Package for posting
 
-## Quality checks
+Hand over the video file, two or three title options, caption text, and
+hashtags per platform, plus one honest line about what was verified and
+what was not (for example, audio checked on desktop but not yet on the
+user's phone). Posting itself still needs the user's go-ahead.
 
-- [ ] Cast looks identical in first, middle, and last scene
-- [ ] Every scene has one clear action and readable captions
-- [ ] Audio is intelligible on a phone speaker
-- [ ] Export is vertical, plays fully, and has no watermark unless the user accepted one
-- [ ] Result was verified with evidence, not assumed
-- [ ] Limits and anything unproven are stated plainly
+## Worked example: Leo carries a parcel that fights back
 
-## Common mistakes
+Leo the Stickman Courier is the recurring test case. A five-scene short,
+roughly forty seconds, built exactly this way:
 
-- Changing character design mid-video
-- Putting two big actions in one short clip
-- Rendering everything before the scene table is approved
-- Copying a reference video's assets instead of recreating the style with original assets
+1. Cast sheet locked first: green cap, red scarf, brown parcel, bicycle.
+   Forbidden: cap color changes, scarf disappearing, a second courier.
+2. Scene table approved before rendering: bicycle ride through the market,
+   parcel lid pops open, rooftop chase, capture, reveal of a larger crate.
+3. Each scene produced separately and compared with scene one; the scene
+   where the scarf turned orange was regenerated alone, not the whole film.
+4. Captions timed to narration, loudness checked, master kept uncaptioned.
+5. Delivered as a playable file with titles and caption text; the user
+   decides when and where it posts.
 
-## How it fits Muse work
+The same shape scales to the Pasar Pagi miniature diorama: Scene 2 there
+runs a full three minutes, so the table carries an advancing market story
+(stalls opening, a delivery arriving, a small mishap, the morning rush)
+instead of a five-second loop stretched to fill the slot.
 
-Fits Muse work directly: Leo the Stickman Courier, Pasar Pagi miniature diorama, and the AkunHub Render Video menu all need locked characters, scene tables, and approval gates.
+## Traps that ruin a short
 
-## Example
+- Cast drift: the character slowly changes across scenes because each
+  prompt was written from memory instead of from the cast sheet.
+- Double-action scenes: a chase and a reveal crammed into one clip, so
+  neither reads clearly on a phone screen.
+- Rendering before approval: beautiful footage of the wrong story.
+- Borrowed assets: lifting frames, music, or characters from the reference
+  video instead of recreating the style with original material.
+- Caption lag: text arriving after the joke, which reads as a mistake
+  even when the visuals are perfect.
+- Silent assumptions: claiming a file is ready when only a thumbnail or a
+  progress bar was ever seen.
 
-Example: a 40-second stickman courier short in 5 scenes — bicycle ride, parcel opens, rooftop chase, capture, larger crate reveal — with the green cap and red scarf locked in every scene.
+## The pre-post quality gate
 
+- [ ] First, middle, and last scene show the identical cast design
+- [ ] Each scene carries one clear action a viewer can retell
+- [ ] Narration is intelligible on a phone speaker at half volume
+- [ ] Export is vertical, plays to the final frame, no stray watermark
+- [ ] Captions match the spoken words and land on time
+- [ ] Duration matches what was promised, with story advancing throughout
+- [ ] Anything unverified is named plainly in the handover note
 
-## Inputs to confirm first
+## What to hand over at wrap
 
-Before starting, confirm these in one short pass. Do not interrogate the user one question at a time when the answers can be gathered together.
-
-- Goal: what finished result the user wants, in one sentence.
-- Audience or destination: who will see it, and on which platform or screen.
-- Constraints: deadline, format, size, budget, accounts, and anything that must not change.
-- Assets available: files, references, logins already connected, and examples the user likes.
-- Approval owner: who says yes before publishing, sending, paying, deleting, or installing.
-
-If an input is missing and cannot be found in connected sources or the workspace, ask once with clear options. Never invent a missing account, price, date, or permission.
-
-## Approval points
-
-- Plan approval: before expensive, public, or irreversible work begins.
-- Draft approval: before the final render, publish, send, or install step.
-- Final approval: the user sees the actual result, not only a description of it.
-
-## Delivery
-
-Deliver the finished result with a short summary of what was done, what was verified, and what still needs the user's decision. Attach or link the actual files. Do not claim success for anything that was only started, queued, or assumed.
+The finished file itself (not a description of it), the scene table it was
+built from, title and caption options, and a short verification note. If a
+scene could not be made to match, say which one and offer the concrete
+options: regenerate, accept, or cut. Never report a short as done while it
+is still queued, rendering, or only imagined.
